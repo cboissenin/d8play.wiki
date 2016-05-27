@@ -5,7 +5,7 @@
 
 
 
-Disable the render cache (this includes the page cache).
+Disable the render cache (this includes the page cache)
     $settings['cache']['bins']['render'] = 'cache.backend.null';
 
 Disable Dynamic Page Cache
