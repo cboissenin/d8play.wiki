@@ -10,3 +10,12 @@ Disable the render cache (this includes the page cache)
 
 Disable Dynamic Page Cache
     $settings['cache']['bins']['dynamic_page_cache'] = 'cache.backend.null';
+
+
+
+
+/**
+ * Disable CSS and JS aggregation.
+ */
+$config['system.performance']['css']['preprocess'] = FALSE;
+$config['system.performance']['js']['preprocess'] = FALSE;
