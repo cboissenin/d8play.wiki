@@ -1,6 +1,5 @@
 Add Drupal Packagist in composer.json : 
-
-'{
+    '{
       "repositories": [
         {
           "type": "composer",
