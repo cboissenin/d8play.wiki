@@ -1,1 +1,10 @@
-Welcome to the d8play wiki!
+Add Drupal Packagist in composer.json : 
+
+{
+      "repositories": [
+        {
+          "type": "composer",
+          "url": "https://packagist.drupal-composer.org"
+        }
+      ]
+    }
